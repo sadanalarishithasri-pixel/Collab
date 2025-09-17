@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriConnect Dashboard</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #2b9d6a;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+    }
+
+    /* Dashboard Layout */
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      margin: 10px;
+      padding: 20px;
+      flex-basis: 30%;
+      box-sizing: border-box;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card h2 {
+      margin-top: 0;
+    }
+    .card p {
+      margin: 10px 0;
+      color: #666;
+    }
+    .button {
+      background-color: #2b9d6a;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .button:hover {
+      background-color: #248a57;
+    }
+
+    /* Weather Widget */
+    .weather {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .weather-icon {
+      width: 50px;
+    }
+
+    /* Media Queries for Responsiveness */
+    @media (max-width: 768px) {
+      .card {
+        flex-basis: 45%;
+      }
+    }
+    @media (max-width: 480px) {
+      .card {
+        flex-basis: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AgriConnect Dashboard</h1>
+    <p>Real-time updates for farmers and buyers</p>
+  </header>
+
+  <div class="container">
+    <!-- Weather Alerts Card -->
+    <div class="card">
+      <h2>Live Weather Alerts</h2>
+      <div class="weather">
+        <img src="https://via.placeholder.com/50" alt="Weather Icon" class="weather-icon">
+        <div>
+          <p><strong>Temperature:</strong> 32°C</p>
+          <p><strong>Humidity:</strong> 65%</p>
+          <p><strong>Condition:</strong> Clear Sky</p>
+        </div>
+      </div>
+      <button class="button" onclick="alert('Weather data updated!')">Update Weather</button>
+    </div>
+
+    <!-- Soil Health Analysis Card -->
+    <div class="card">
+      <h2>Soil Health Analysis (IoT)</h2>
+      <p><strong>pH:</strong> 6.5 (Optimal)</p>
+      <p><strong>Moisture:</strong> 45% (Moderate)</p>
+      <p><strong>Temperature:</strong> 25°C (Ideal)</p>
+      <button class="button" onclick="alert('Soil data updated!')">Update Soil Data</button>
+    </div>
+
+    <!-- Crop Price Tracking Card -->
+    <div class="card">
+      <h2>Crop Price Tracking</h2>
+      <p><strong>Wheat:</strong> $250/ton</p>
+      <p><strong>Rice:</strong> $300/ton</p>
+      <p><strong>Corn:</strong> $220/ton</p>
+      <button class="button" onclick="alert('Price data updated!')">Update Prices</button>
+    </div>
+
+    <!-- Farmer-to-Buyer Sales Card -->
+    <div class="card">
+      <h2>Direct Farmer-to-Buyer Sales</h2>
+      <p><strong>Wheat available for sale:</strong> 50 tons</p>
+      <p><strong>Price:</strong> $250/ton</p>
+      <button class="button" onclick="alert('Contact details shared with buyer!')">Contact Buyer</button>
+    </div>
+  </div>
+
+  <script>
+    // JavaScript to handle updates for dynamic content (dummy implementation)
+    function updateWeather() {
+      alert("Weather data has been updated!");
+    }
+
+    function updateSoilHealth() {
+      alert("Soil health data has been updated!");
+    }
+
+    function updatePrices() {
+      alert("Crop prices have been updated!");
+    }
+
+    function contactBuyer() {
+      alert("Connecting with the buyer...");
+    }
+  </script>
+</body>
+</html>
